@@ -26,10 +26,20 @@ print("=" * 50)
 
 topic = input("\nEnter a subject or topic: ")
 
+if not topic:
+    print("Please enter a valid topic.")
+    exit()
+
 try:
     response = chat.send_message(
         f"""
         Create a study plan for {topic}.
+        
+        Requirements:
+        - Give 5-8 important subtopics.
+        - Arrange them in the recommended learning order.
+        - Give a one-line description for each subtopic.
+        - Keep the response concise.
 
         Format:
         1. Subtopic name
@@ -53,6 +63,9 @@ print("Type 'exit' or 'quit' to end the session.\n")
 
 while True:
     question = input("Ask: ")
+    
+    if not question:
+        continue
 
     if question.lower() in ["exit", "quit"]:
         break
@@ -71,4 +84,7 @@ print("Session Summary")
 print("=" * 50)
 print(f"Topic Studied   : {topic}")
 print(f"Questions Asked : {question_count}")
+if question_count == 0:
+    print("No follow-up questions were asked.")
+    
 print("Thank you for using AI Study Assistant!")
