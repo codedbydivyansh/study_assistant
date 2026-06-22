@@ -130,29 +130,19 @@ Thank you for using AI Study Assistant!
 
 ---
 
-## 🧠 Prompt Engineering Decisions
+## Prompt Engineering Writeup
 
-### Role Assignment
+### 1. What role did you assign in your system prompt, and why did you choose that framing?
 
-The model is assigned the role of an **expert study planner and tutor** to ensure responses remain educational and focused.
+I assigned the model the role of an **expert study planner and tutor**. This framing encourages the model to behave like an educational assistant rather than a general chatbot. By defining a specific role, the responses become more focused on generating structured study plans and answering academic questions in a concise and helpful manner.
 
-### Structured Output
+### 2. What format did you specify for the study plan output, and how did you enforce it in the prompt?
 
-The prompt instructs the model to:
+I instructed the model to generate **5–8 important subtopics**, arrange them in a **recommended learning order**, and provide a **one-line description** for each subtopic. I enforced this by explicitly including formatting requirements and constraints in the system prompt, such as using headings and bullet points and keeping the responses concise. These instructions made the outputs more consistent and easier to follow.
 
-* Generate 5–8 subtopics.
-* Provide one-line descriptions.
-* Present content in a logical learning order.
+### 3. What happens if you remove the system prompt entirely?
 
-### Constraints
-
-The model is instructed to:
-
-* Keep responses concise.
-* Avoid unnecessary theory.
-* Ignore unrelated requests.
-
-These instructions improve consistency, readability, and the overall user experience.
+After removing the system prompt, the model still generated a study plan, but the output became less consistent and more verbose. The responses often included unnecessary explanations and sometimes ignored the requested structure, making the study plans less organized and predictable.
 
 ---
 
@@ -160,15 +150,15 @@ These instructions improve consistency, readability, and the overall user experi
 
 ### Study Plan Generation
 
-![Study Plan](screenshots/study-plan.png)
+![alt text](<Screenshot 2026-06-22 231347.png>)
 
 ### Follow-up Questions
 
-![Follow Up Questions](screenshots/follow-up-question.png)
+![alt text](<Screenshot 2026-06-22 231605.png>)
 
 ### Session Summary
 
-![Session Summary](screenshots/session-summary.png)
+![alt text](<Screenshot 2026-06-22 231706.png>)
 
 ---
 
