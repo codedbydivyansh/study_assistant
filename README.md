@@ -146,19 +146,16 @@ After removing the system prompt, the model still generated a study plan, but th
 
 ---
 
-## 📸 Screenshots
+## 📷 Screenshots
 
 ### Study Plan Generation
-
-![alt text](<Screenshot 2026-06-22 231347.png>)
+![Study Plan](screenshots/study_plan.png)
 
 ### Follow-up Questions
-
-![alt text](<Screenshot 2026-06-22 231605.png>)
+![Follow Up](screenshots/follow-up.png)
 
 ### Session Summary
-
-![alt text](<Screenshot 2026-06-22 231706.png>)
+![Session Summary](screenshots/summary.png)
 
 ---
 
